@@ -1,73 +1,69 @@
-# Welcome to your Lovable project
+# Smart Job Portal 🚀
 
-## Project info
+A **Smart Job Portal** designed to intelligently connect job seekers with suitable job opportunities based on skills, experience, and preferences.  
+This platform improves employment accessibility and supports inclusive economic growth by reducing the gap between candidates and employers.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## 📌 Problem Statement
 
-There are several ways of editing your application.
+Traditional job portals rely heavily on manual search and keyword matching, which often leads to:
+- Poor job recommendations
+- Time-consuming application processes
+- Skill mismatch between candidates and employers
 
-**Use Lovable**
+This project aims to solve these issues using **smart matching mechanisms** and **structured profile management**.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+---
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🎯 Objectives
 
-**Use your preferred IDE**
+- Provide an intelligent job-matching system
+- Simplify job search for candidates
+- Enable employers to find suitable candidates efficiently
+- Improve employability and accessibility
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## 🧠 Key Features
+- AI enabled Resume enhancing
+- Skilled based job matching system
 
-Follow these steps:
+### 👤 User Authentication
+- Secure user registration and login
+- Password encryption and session handling
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### 🏢 Employer Module
+- Employer registration and login
+- Post job vacancies
+- Manage job postings
+- View and filter candidate applications
 
-# Step 3: Install the necessary dependencies.
-npm i
+### 🤖 Smart Job Matching
+- Skill-based job recommendations
+- Experience and qualification filtering
+- Reduces irrelevant job listings
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+### 📄 Resume Management
+- Upload and update resumes
+- Resume visibility for employers
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🛠️ Tech Stack
 
-**Use GitHub Codespaces**
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### Backend
+- Python (Flask / Django) *(choose what you used)*
+- RESTful APIs
 
-## What technologies are used for this project?
+### Database
+- PostgreSQL
 
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+### Version Control
+- Git & GitHub
